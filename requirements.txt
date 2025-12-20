@@ -1,0 +1,22 @@
+# Core Web Frameworks
+fastapi
+uvicorn
+streamlit
+
+# LangGraph and LangChain
+langgraph
+langchain
+langchain-ollama
+langchain-core
+
+# Research Tools
+arxiv
+PyPDF2
+requests
+
+# Data Visualization
+matplotlib
+
+# Utilities
+python-multipart
+pydantic
